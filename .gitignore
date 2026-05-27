@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+/tmp/
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.webp
+venv/
+.venv/
